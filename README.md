@@ -1,4 +1,4 @@
-# Les ailes de Marie
+# Diva Wings
 
 ## Mettre en ligne avec GitHub Pages
 1. Sur github.com, crée un dépôt (« New repository »), public.
