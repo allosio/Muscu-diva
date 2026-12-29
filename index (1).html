@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Diva Wings</title>
+<meta name="claude:search" content="Carnet de musculation bas du corps pour débutante, axé fessiers, avec trois séances modifiables. On valide les séries, un chrono de repos se lance, la charge conseillée évolue et les dates s’affichent dans un calendrier. Thème bleu clair et bordeaux avec un chat noir ange.">
+<meta name="apple-mobile-web-app-title" content="Diva Wings">
+<meta name="application-name" content="Diva Wings">
+<link rel="manifest" href="manifest.webmanifest?v=2">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#75172f">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#e4f2ff;--card:#fff;--ink:#3b1220;--soft:#7d5563;--wine:#75172f;--on:#fff;--sky:#bfe0fb;--line:#c5def4;--hero:#75172f;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1f0d15;--card:#331724;--ink:#eaf5ff;--soft:#c9a9b6;--wine:#a9d6fa;--on:#3b1220;--sky:#4a2638;--line:#542a3c;--hero:#5e1328}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1f0d15;--card:#331724;--ink:#eaf5ff;--soft:#c9a9b6;--wine:#a9d6fa;--on:#3b1220;--sky:#4a2638;--line:#542a3c;--hero:#5e1328}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Nunito,system-ui,sans-serif}
+.hero{background:var(--hero);color:#d9eeff;text-align:center;padding:12px 16px 26px;border-radius:0 0 50% 50%/0 0 34px 34px}
+.hero svg{width:240px;max-width:72%}
+blockquote{margin:10px auto 0;max-width:420px;font:700 1.3rem/1.3 'Cormorant Garamond',Georgia,serif}cite{display:block;margin-top:6px;font:normal .85rem Nunito,sans-serif;opacity:.85}
+h1,h2{font-family:'Cormorant Garamond',Georgia,serif;margin:0;line-height:1.15}h1{font-size:2.4rem}h2{font-size:1.7rem;color:var(--wine);text-align:center}h2::first-letter{text-transform:uppercase}
+main{max-width:520px;margin:auto;padding:16px 14px 160px}
+button,input,select,textarea{font:inherit;color:var(--ink)}
+button{font-weight:700;color:var(--wine);background:var(--card);border:2px solid var(--wine);border-radius:999px;padding:6px 14px;min-height:44px;cursor:pointer}
+button[aria-pressed=true],.go{background:var(--wine);color:var(--on)}
+input,select,textarea{width:100%;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:9px}
+:focus-visible{outline:3px solid var(--wine);outline-offset:2px}
+label{display:block;font-weight:700;margin-bottom:8px}
+.tabs,.row{display:flex;gap:8px;margin:10px 0}.tabs button,.row button{flex:1;padding:6px 4px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:38px 38px 16px 16px;padding:18px 14px 14px;margin:14px 0 20px;box-shadow:0 6px 0 var(--sky)}
+.soft{color:var(--soft);margin:4px 0;text-align:center}
+details{margin:8px 0}summary{cursor:pointer;font-weight:700;color:var(--wine)}
+.load{display:flex;justify-content:center;align-items:center;gap:14px;margin:10px 0}.load strong{font:700 2.2rem 'Cormorant Garamond',Georgia,serif;min-width:140px;text-align:center}
+.round{width:46px;font-size:1.4rem;padding:0}
+.set{display:grid;grid-template-columns:62px 1fr 104px;gap:8px;align-items:center;margin-top:8px}.set input{text-align:center;font-weight:700}
+.head{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:700}
+.bar{height:12px;background:var(--sky);border-radius:9px;overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;background:var(--wine);transition:width .3s}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.grid label{font-size:.85rem}
+.go{width:100%;min-height:54px}.msg{white-space:pre-line;font-weight:700}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;text-align:center}.cal span{padding:6px 0;border-radius:50%}.cal .hit{background:var(--wine);color:var(--on);font-weight:700}.cal .today{outline:2px dashed var(--wine)}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:var(--card);border-top:1px solid var(--line)}nav button{flex:1}
+#rest{position:fixed;left:14px;right:14px;bottom:calc(80px + env(safe-area-inset-bottom,0px));max-width:492px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:8px 8px 8px 20px;border-radius:999px;background:var(--hero);color:#d9eeff;font-weight:700;font-size:1.2rem}
+</style></head><body>
+<header class="hero">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 240 226" role="img" aria-label="Chat noir aux yeux jaunes avec un collier à croix, des ailes et une auréole"><defs><radialGradient id="f" cx=".5" cy=".3" r=".7"><stop offset="0" stop-color="#352d38"/><stop offset="1" stop-color="#100c11"/></radialGradient><radialGradient id="y"><stop offset=".3" stop-color="#ffe36b"/><stop offset="1" stop-color="#cf940f"/></radialGradient></defs>
+<circle cx="120" cy="128" r="92" fill="#bfe0fb"/>
+<g id="w"><path fill="#fff" stroke="#75172f" stroke-width="2" stroke-linejoin="round" d="M84 180C50 184 14 150 4 80C16 96 30 100 42 98C32 104 28 110 30 116C40 112 48 112 56 116C48 120 45 126 47 132C56 128 64 128 72 134C66 138 65 144 68 148C76 146 84 150 90 156Z"/><path fill="none" stroke="#a9d6fa" stroke-width="2" d="M18 102Q44 130 74 160M34 130Q56 144 78 168"/></g>
+<use xlink:href="#w" transform="matrix(-1 0 0 1 240 0)"/>
+<path fill="#151015" d="M70 205C72 172 86 146 120 144C154 146 168 172 170 205A92 92 0 0 1 70 205Z"/>
+<path fill="url(#f)" stroke="#4a3f50" d="M72 104C70 86 72 64 72 42C86 49 98 58 105 68Q120 64 135 68C142 58 154 49 168 42C168 64 170 86 168 104C177 136 152 160 120 160C88 160 63 136 72 104Z"/>
+<path fill="#5e454c" d="M77 52C86 58 93 65 97 72L80 88ZM163 52C154 58 147 65 143 72L160 88Z"/>
+<path fill="none" stroke="#a89399" stroke-width=".8" d="M81 82l9-14M82 86l12-11M159 82l-9-14M158 86l-12-11"/>
+<g fill="url(#y)" stroke="#2a1d08" stroke-width="2"><ellipse cx="97" cy="108" rx="15" ry="14"/><ellipse cx="143" cy="108" rx="15" ry="14"/></g>
+<g fill="#0d090b"><ellipse cx="98" cy="108" rx="4" ry="11"/><ellipse cx="142" cy="108" rx="4" ry="11"/></g>
+<g fill="#fff"><circle cx="103" cy="102" r="3"/><circle cx="147" cy="102" r="3"/></g>
+<path fill="#322730" d="M111 128q9-5 18 0q-3 8-9 9q-6-1-9-9z"/><path fill="none" stroke="#6a5563" stroke-width="1.6" stroke-linecap="round" d="M115 128q5-2 10 0M120 137v5q-4 6-11 3M120 142q4 6 11 3"/>
+<path fill="none" stroke="#8494a8" stroke-linecap="round" d="M104 133Q74 126 38 122M104 137Q76 139 42 150M106 141Q88 148 64 166M136 133Q166 126 202 122M136 137Q164 139 198 150M134 141Q152 148 176 166M93 93Q86 78 72 70M147 93Q154 78 168 70"/>
+<ellipse cx="120" cy="28" rx="36" ry="9" fill="none" stroke="#f0bb3f" stroke-width="6"/>
+<g fill="none" stroke="#f6c95a" stroke-linecap="round"><path d="M85 157C95 168 108 173 120 173S145 168 155 157M120 177V188" stroke-width="1.5"/><path d="M85 157C95 168 108 173 120 173S145 168 155 157M120 177V188" stroke-width="4.5" stroke-dasharray="2 5"/><circle cx="120" cy="175" r="3.5" stroke-width="2"/><circle cx="120" cy="191" r="3" stroke-width="2"/></g>
+<path fill="#f6c95a" stroke="#9a6d0c" d="M117 194h6v7h8v5h-8v15h-6v-15h-8v-5h8z"/></svg>
+<h1>Diva Wings</h1>
+<blockquote id="verse"></blockquote>
+</header>
+<main id="app"></main>
+<div id="rest" hidden><span id="time" role="timer"></span><button data-a="skip">Passer</button></div>
+<nav><button data-a="view" data-v="train">Entraînement</button><button data-a="view" data-v="follow">Mon suivi</button></nav>
+<script>
+// nom: [séries, reps min, reps max, kg, palier, repos s, conseil]
+const L={
+'Hip thrust':[3,8,12,60,5,120,'Haut du dos sur le banc, barre au pli des hanches avec un coussin. Monte en serrant les fessiers, menton rentré. Charge barre comprise.'],
+'Hip thrust avec pause':[3,8,12,50,5,90,'Comme le hip thrust, en restant 2 secondes en haut.'],
+'Pont fessier':[3,12,15,10,2.5,60,'Allongée, pieds à plat au sol, monte le bassin sans cambrer.'],
+'Squat':[3,8,10,50,2.5,150,'Barre sur le haut du dos, dos gainé, genoux dans l’axe des pieds. Charge barre comprise.'],
+'Squat sumo haltère':[3,10,12,12,2,90,'Pieds larges, pointes ouvertes, haltère entre les jambes.'],
+'Presse, pieds hauts':[3,10,15,70,5,120,'Pieds hauts et écartés, bas du dos collé, genoux jamais verrouillés.'],
+'RDL':[3,8,12,40,2.5,120,'Genoux à peine pliés, recule les hanches, barre près des jambes, dos droit. Remonte quand tu sens bien l’arrière des cuisses. Charge barre comprise.'],
+'RDL haltères':[3,8,12,8,1,90,'Même geste que le RDL, un haltère dans chaque main. Charge par haltère.'],
+'Fente arrière':[3,8,12,4,1,90,'Grand pas en arrière, buste un peu penché. Charge par haltère, reps par jambe.'],
+'Fente bulgare':[3,8,10,4,1,90,'Pied arrière sur un banc. Charge par haltère, reps par jambe.'],
+'Step-up':[3,8,12,4,1,90,'Monte sur un banc en poussant avec la jambe du haut. Reps par jambe.'],
+'Abduction à la machine':[3,15,20,20,2.5,60,'Buste un peu penché en avant, ouvre puis reviens lentement.'],
+'Abduction à la poulie':[3,12,15,2.5,1.25,60,'Écarte la jambe sans pencher le buste. Reps par jambe.'],
+'Kickback à la poulie':[3,12,15,5,2.5,60,'Pousse la jambe vers l’arrière sans cambrer. Reps par jambe.'],
+'Leg curl':[3,10,15,15,2.5,90,'Hanches collées au siège ou au banc, descente lente.'],
+'Extension lombaire 45°':[3,12,15,0,2.5,60,'Dos neutre, remonte avec les fessiers sans aller trop haut.']};
+let uid=Date.now();
+const mk=n=>{const[s,a,b,,p,r]=L[n]||[3,10,12,0,1,90];return{u:++uid,n,s,a,b,p,r}};
+const base=()=>[['Hip thrust','RDL','Fente arrière','Abduction à la machine'],['Squat','Presse, pieds hauts','Kickback à la poulie','Abduction à la machine'],['Hip thrust avec pause','Fente bulgare','Leg curl','Abduction à la machine']].map(d=>d.map(mk));
+const KEY='marie2';
+const iso=(d=new Date())=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+let S={day:0,prog:base(),load:{},draft:{},hist:[]};
+try{Object.assign(S,JSON.parse(localStorage.getItem(KEY))||{})}catch(e){}
+if(!S.v){S.prog.flat().forEach(e=>{if(e.n==='Goblet squat')e.n='Fente bulgare'});['Squat','Hip thrust','Hip thrust avec pause','RDL','Presse, pieds hauts'].forEach(n=>{if(S.load[n]<L[n][3])delete S.load[n]});S.v=2}
+let view='train',edit=false,date=iso(),month=new Date(),msg='',end=0,timer;
+month.setDate(1);
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const $=s=>document.querySelector(s);
+const esc=t=>String(t).replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+const kg=n=>S.load[n]??L[n]?.[3]??0;
+const fmt=x=>String(+(+x).toFixed(2)).replace('.',',')+' kg';
+const long=d=>new Date(d+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'});
+const last=n=>{for(const h of S.hist){const x=h.ex.find(e=>e.n===n);if(x)return{...x,date:h.date}}};
+const opts=cur=>[...new Set([...Object.keys(L),cur])].filter(Boolean).map(k=>`<option${k===cur?' selected':''}>${esc(k)}</option>`).join('');
+
+function card(e,i){
+ const n=esc(e.n);
+ if(edit)return `<section class="card"><label>Exercice<select data-f="n" data-i="${i}">${opts(e.n)}</select></label><div class="grid">${[['s','Séries'],['a','Reps min'],['b','Reps max'],['w','Kg'],['p','Palier kg'],['r','Repos (s)']].map(([f,t])=>`<label>${t}<input type="number" inputmode="decimal" min="0" step="any" data-f="${f}" data-i="${i}" value="${f=='w'?kg(e.n):e[f]}"></label>`).join('')}</div><div class="row"><button data-a="up" data-v="${i}">Monter</button><button data-a="down" data-v="${i}">Descendre</button><button data-a="del" data-v="${i}">Supprimer</button></div></section>`;
+ const d=S.draft[e.u]||{},l=last(e.n);
+ return `<section class="card"><h2>${n}</h2><p class="soft">${e.s} séries de ${e.a} à ${e.b} reps</p>
+<div class="load"><button class="round" data-a="kg" data-v="${i}" data-d="-1" aria-label="Baisser la charge">−</button><strong>${fmt(kg(e.n))}</strong><button class="round" data-a="kg" data-v="${i}" data-d="1" aria-label="Monter la charge">+</button></div>
+${l?`<p class="soft">Le ${l.date.split('-').reverse().join('/')} : ${fmt(l.w)} × ${l.reps.join(', ')}</p>`:''}
+${Array.from({length:e.s},(_,k)=>`<div class="set"><span>Série ${k+1}</span><input type="number" inputmode="numeric" min="0" data-u="${e.u}" data-k="${k}" value="${d.r?.[k]??''}" placeholder="reps" aria-label="${n}, répétitions de la série ${k+1}"><button data-a="ok" data-v="${i}" data-k="${k}" aria-pressed="${!!d.ok?.[k]}">${d.ok?.[k]?'Faite ✓':'Valider'}</button></div>`).join('')}<p class="soft">C’était comment ?</p><div class="row">${['Facile','Correct','Dur'].map(f=>`<button data-a="feel" data-v="${i}" data-x="${f}" aria-pressed="${d.f===f}">${f}</button>`).join('')}</div></section>`;
+}
+
+function train(){
+ const list=S.prog[S.day],tot=list.reduce((t,e)=>t+e.s,0),done=list.reduce((t,e)=>t+(S.draft[e.u]?.ok||[]).slice(0,e.s).filter(Boolean).length,0);
+ return `<div class="tabs">${[0,1,2].map(d=>`<button data-a="day" data-v="${d}" aria-pressed="${d===S.day}">SÉANCE ${d+1}</button>`).join('')}</div>
+<label>Date de la séance, ${long(date)}<input type="date" id="date" value="${date}"></label>
+<div class="head"><span>${done} / ${tot} séries</span><button data-a="edit">${edit?'Enregistrer mes changements':'Modifier les exos'}</button></div>
+<div class="bar"><i style="width:${tot?done/tot*100:0}%"></i></div>
+${list.map(card).join('')}
+${edit?`<section class="card"><h2>Ajouter un exercice</h2><label>Dans la liste<select id="pick">${opts()}</select></label><label>Ou écris le tien<input id="custom" maxlength="40"></label><div class="row"><button data-a="add">Ajouter</button></div><div class="row"><button data-a="reset">Revenir au programme de départ</button></div></section>`:'<button class="go" data-a="finish">Enregistrer la séance</button>'}`;
+}
+
+let pick='Squat';
+function chart(){
+ const names=[...new Set(S.hist.flatMap(h=>h.ex.map(x=>x.n)))];
+ if(!names.length)return'<section class="card"><h2>Ma progression</h2><p class="soft">Ta courbe apparaîtra après ta première séance.</p></section>';
+ if(!names.includes(pick))pick=names[0];
+ const pts=[...S.hist].reverse().flatMap(h=>h.ex.filter(x=>x.n===pick).map(x=>({d:h.date,w:x.w})));
+ const ws=pts.map(p=>p.w),min=Math.min(...ws),max=Math.max(...ws);
+ const X=i=>pts.length>1?58+i*250/(pts.length-1):183,Y=w=>130-(w-min+2.5)/(max-min+5)*115;
+ const day=d=>d.slice(8)+'/'+d.slice(5,7),txt='fill="var(--soft)" font-size="11"';
+ return `<section class="card"><h2>Ma progression</h2><select id="curve" aria-label="Exercice">${names.map(n=>`<option${n===pick?' selected':''}>${esc(n)}</option>`).join('')}</select>
+<svg viewBox="0 0 320 155" style="width:100%" role="img" aria-label="Charge à chaque séance">${[...new Set([min,max])].map(w=>`<line x1="52" x2="312" y1="${Y(w)}" y2="${Y(w)}" stroke="var(--line)"/><text x="0" y="${Y(w)+4}" ${txt}>${fmt(w)}</text>`).join('')}
+<polyline fill="none" stroke="var(--wine)" stroke-width="3" points="${pts.map((p,i)=>X(i)+','+Y(p.w)).join(' ')}"/>${pts.map((p,i)=>`<circle cx="${X(i)}" cy="${Y(p.w)}" r="4" fill="var(--wine)"/>`).join('')}
+<text x="52" y="150" ${txt}>${day(pts[0].d)}</text><text x="312" y="150" text-anchor="end" ${txt}>${day(pts.at(-1).d)}</text></svg></section>`;
+}
+function follow(){
+ const y=month.getFullYear(),m=month.getMonth();
+ let c=[...'LMMJVSD'].map(x=>`<b>${x}</b>`).join('')+'<span></span>'.repeat((new Date(y,m,1).getDay()+6)%7);
+ for(let j=1;j<=new Date(y,m+1,0).getDate();j++){const k=iso(new Date(y,m,j));c+=`<span class="${S.hist.some(h=>h.date===k)?'hit':''}${k===iso()?' today':''}">${j}</span>`}
+ const count=S.hist.filter(h=>h.date.startsWith(iso(month).slice(0,7))).length,best={};
+ S.hist.forEach(h=>h.ex.forEach(x=>best[x.n]=Math.max(best[x.n]??0,x.w)));
+ return `<section class="card"><h2>${month.toLocaleDateString('fr-FR',{month:'long',year:'numeric'})}</h2><p class="soft">Séances ce mois-ci : ${count}. Au total : ${S.hist.length}.</p><div class="cal">${c}</div><div class="row"><button data-a="prev">Mois d’avant</button><button data-a="next">Mois d’après</button></div></section>
+${chart()}
+${S.hist.length?`<section class="card"><h2>Mes records</h2>${Object.entries(best).map(([n,w])=>`<p>${esc(n)} : <b>${fmt(w)}</b></p>`).join('')}</section>`:''}
+<section class="card"><h2>Mes séances</h2>${S.hist.map(h=>`<details><summary>SÉANCE ${h.day+1}, ${long(h.date)} ${h.date.slice(0,4)}</summary>${h.ex.map(x=>`<p>${esc(x.n)} : ${fmt(x.w)} × ${x.reps.join(', ')}${x.f?' ('+esc(x.f)+')':''}</p>`).join('')}<button data-a="rm" data-v="${h.id}">Supprimer</button></details>`).join('')||'<p class="soft">Enregistre ta première séance pour la voir ici.</p>'}</section>
+<details><summary>Sauvegarder mes données</summary><p>Copie le texte et garde-le dans tes notes. Pour récupérer tes données, colle-le ici puis touche « Restaurer ».</p><textarea id="data" rows="4" aria-label="Sauvegarde"></textarea><div class="row"><button data-a="backup">Afficher la sauvegarde</button><button data-a="restore">Restaurer</button></div></details>`;
+}
+
+// Versets : Louis Segond 1910
+const V=[
+['Josué 1.9','Fortifie-toi et prends courage […] car l’Éternel, ton Dieu, est avec toi dans tout ce que tu entreprendras.'],
+['Psaume 91.4','Il te couvrira de ses plumes, et tu trouveras un refuge sous ses ailes.'],
+['Psaume 91.11','Car il ordonnera à ses anges de te garder dans toutes tes voies.'],
+['Psaume 121.7-8','L’Éternel te gardera de tout mal, il gardera ton âme ; l’Éternel gardera ton départ et ton arrivée, dès maintenant et à jamais.'],
+['Psaume 23.1','L’Éternel est mon berger : je ne manquerai de rien.'],
+['Psaume 27.1','L’Éternel est ma lumière et mon salut : de qui aurais-je crainte ?'],
+['Psaume 28.7','L’Éternel est ma force et mon bouclier ; en lui mon cœur se confie, et je suis secouru.'],
+['Psaume 34.8','L’ange de l’Éternel campe autour de ceux qui le craignent, et il les arrache au danger.'],
+['Psaume 37.5','Recommande ton sort à l’Éternel, mets en lui ta confiance, et il agira.'],
+['Psaume 46.2','Dieu est pour nous un refuge et un appui, un secours qui ne manque jamais dans la détresse.'],
+['Psaume 56.4','Quand je suis dans la crainte, en toi je me confie.'],
+['Psaume 118.24','C’est ici la journée que l’Éternel a faite : qu’elle soit pour nous un sujet d’allégresse et de joie !'],
+['Psaume 139.14','Je te loue de ce que je suis une créature si merveilleuse.'],
+['Ésaïe 40.31','Ceux qui se confient en l’Éternel renouvellent leur force. Ils prennent le vol comme les aigles ; ils courent, et ne se lassent point.'],
+['Ésaïe 41.10','Ne crains rien, car je suis avec toi […] je te fortifie, je viens à ton secours.'],
+['Jérémie 29.11','Car je connais les projets que j’ai formés sur vous, dit l’Éternel, projets de paix et non de malheur, afin de vous donner un avenir et de l’espérance.'],
+['Psaume 31.25','Fortifiez-vous et que votre cœur s’affermisse, vous tous qui espérez en l’Éternel !'],
+['Exode 14.14','L’Éternel combattra pour vous ; et vous, gardez le silence.'],
+['Nombres 6.24','Que l’Éternel te bénisse, et qu’il te garde !'],
+['Proverbes 3.5','Confie-toi en l’Éternel de tout ton cœur, et ne t’appuie pas sur ta sagesse.'],
+['Proverbes 18.10','Le nom de l’Éternel est une tour forte ; le juste s’y réfugie, et se trouve en sûreté.'],
+['Proverbes 31.25','Elle est revêtue de force et de gloire, et elle se rit de l’avenir.'],
+['Philippiens 4.13','Je puis tout par celui qui me fortifie.'],
+['2 Timothée 1.7','Ce n’est pas un esprit de timidité que Dieu nous a donné, mais un esprit de force, d’amour et de sagesse.'],
+['Romains 8.31','Si Dieu est pour nous, qui sera contre nous ?'],
+['Matthieu 11.28','Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos.'],
+['Marc 9.23','Tout est possible à celui qui croit.'],
+['Luc 1.37','Car rien n’est impossible à Dieu.'],
+['Jean 14.27','Je vous laisse la paix, je vous donne ma paix. […] Que votre cœur ne se trouble point, et ne s’alarme point.'],
+['Jean 16.33','Prenez courage, j’ai vaincu le monde.'],
+['Hébreux 11.1','La foi est une ferme assurance des choses qu’on espère, une démonstration de celles qu’on ne voit pas.'],
+['1 Pierre 5.7','Déchargez-vous sur lui de tous vos soucis, car lui-même prend soin de vous.'],
+['2 Thessaloniciens 3.3','Le Seigneur est fidèle, il vous affermira et vous préservera du malin.'],
+['Psaume 23.4','Quand je marche dans la vallée de l’ombre de la mort, je ne crains aucun mal, car tu es avec moi.'],
+['Psaume 91.1','Celui qui demeure sous l’abri du Très-Haut repose à l’ombre du Tout-Puissant.'],
+['Psaume 91.2','Je dis à l’Éternel : Mon refuge et ma forteresse, mon Dieu en qui je me confie !'],
+['Psaume 121.1-2','Je lève mes yeux vers les montagnes… D’où me viendra le secours ? Le secours me vient de l’Éternel, qui a fait les cieux et la terre.'],
+['Psaume 16.8','J’ai constamment l’Éternel sous mes yeux ; quand il est à ma droite, je ne chancelle pas.'],
+['Psaume 55.23','Remets ton sort à l’Éternel, et il te soutiendra.'],
+['Psaume 145.18','L’Éternel est près de tous ceux qui l’invoquent, de tous ceux qui l’invoquent avec sincérité.'],
+['Psaume 32.8','Je t’instruirai et te montrerai la voie que tu dois suivre ; je te conseillerai, j’aurai le regard sur toi.'],
+['Psaume 37.4','Fais de l’Éternel tes délices, et il te donnera ce que ton cœur désire.'],
+['Psaume 62.2','Oui, c’est en Dieu que mon âme se confie ; de lui vient mon salut.'],
+['Psaume 73.26','Ma chair et mon cœur peuvent se consumer : Dieu sera toujours le rocher de mon cœur et mon partage.'],
+['Psaume 30.6','Le soir arrivent les pleurs, et le matin l’allégresse.'],
+['Psaume 147.3','Il guérit ceux qui ont le cœur brisé, et il panse leurs blessures.'],
+['Psaume 34.19','L’Éternel est près de ceux qui ont le cœur brisé.'],
+['Proverbes 16.3','Recommande à l’Éternel tes œuvres, et tes projets réussiront.'],
+['Ésaïe 26.3','À celui qui est ferme dans ses sentiments tu assures la paix, la paix, parce qu’il se confie en toi.'],
+['Ésaïe 54.17','Toute arme forgée contre toi sera sans effet.'],
+['Ésaïe 43.1','Ne crains rien, car je te rachète, je t’appelle par ton nom : tu es à moi !'],
+['Ésaïe 60.1','Lève-toi, sois éclairée, car ta lumière arrive, et la gloire de l’Éternel se lève sur toi.'],
+['Lamentations 3.22-23','Les bontés de l’Éternel ne sont pas épuisées […] elles se renouvellent chaque matin.'],
+['Nahum 1.7','L’Éternel est bon, il est un refuge au jour de la détresse.'],
+['Habakuk 3.19','L’Éternel, le Seigneur, est ma force ; il rend mes pieds semblables à ceux des biches.'],
+['Matthieu 6.34','Ne vous inquiétez donc pas du lendemain ; car le lendemain aura soin de lui-même.'],
+['Matthieu 7.7','Demandez, et l’on vous donnera ; cherchez, et vous trouverez ; frappez, et l’on vous ouvrira.'],
+['Matthieu 28.20','Et voici, je suis avec vous tous les jours, jusqu’à la fin du monde.'],
+['Romains 8.28','Toutes choses concourent au bien de ceux qui aiment Dieu.'],
+['Romains 12.12','Réjouissez-vous en espérance. Soyez patients dans l’affliction. Persévérez dans la prière.'],
+['Romains 15.13','Que le Dieu de l’espérance vous remplisse de toute joie et de toute paix dans la foi.'],
+['2 Corinthiens 5.7','Car nous marchons par la foi et non par la vue.'],
+['2 Corinthiens 12.9','Ma grâce te suffit, car ma puissance s’accomplit dans la faiblesse.'],
+['Éphésiens 6.10','Fortifiez-vous dans le Seigneur, et par sa force toute-puissante.'],
+['1 Jean 4.18','La crainte n’est pas dans l’amour, mais l’amour parfait bannit la crainte.'],
+['Philippiens 4.7','Et la paix de Dieu, qui surpasse toute intelligence, gardera vos cœurs et vos pensées en Jésus-Christ.'],
+['Psaume 4.9','Je me couche et je m’endors en paix, car toi seul, ô Éternel ! tu me donnes la sécurité dans ma demeure.']];
+function verse(){
+ const[r,t]=V[(S.vs??S.hist.length)%V.length];
+ $('#verse').innerHTML=`« ${t} »<cite>${r}, Louis Segond</cite>`;
+}
+function draw(){
+ verse();
+ $('#app').innerHTML=(msg?`<p class="card msg" role="status">${esc(msg)}</p>`:'')+(view==='train'?train():follow());
+ document.querySelectorAll('[data-a="view"]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===view));
+}
+function tick(){
+ const s=Math.ceil((end-Date.now())/1000);
+ if(s<=0){clearInterval(timer);$('#time').textContent='C’est reparti !';navigator.vibrate?.(300);const old=end;setTimeout(()=>{if(end===old)$('#rest').hidden=true},3000);return}
+ $('#time').textContent=`Repos ${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;
+}
+function rest(sec){end=Date.now()+sec*1000;clearInterval(timer);timer=setInterval(tick,250);$('#rest').hidden=false;tick()}
+function stop(){clearInterval(timer);end=0;$('#rest').hidden=true}
+function swap(i,d){const l=S.prog[S.day],j=i+d;if(l[j])[l[i],l[j]]=[l[j],l[i]]}
+function finish(){
+ const ex=[],tips=[];
+ S.prog[S.day].forEach(e=>{
+  const reps=(S.draft[e.u]?.r||[]).slice(0,e.s).filter(v=>v!=null&&v!=='').map(Number);
+  if(!reps.length)return;
+  const w=kg(e.n),old=S.hist.flatMap(h=>h.ex.filter(x=>x.n===e.n).map(x=>x.w));
+  const f=S.draft[e.u].f,full=reps.length>=e.s,top=full&&reps.every(r=>r>=e.b),mid=full&&reps.every(r=>r>=e.a);
+  const up=f==='Dur'?0:f==='Facile'?(top?2:mid?1:0):(top?1:0);
+  ex.push({n:e.n,w,reps,f});
+  if(old.length&&w>Math.max(...old))tips.push(`Nouveau record sur ${e.n} : ${fmt(w)} !`);
+  if(up){S.load[e.n]=w+up*e.p;tips.push(`${e.n} : la prochaine fois, ${fmt(S.load[e.n])}`)}
+  else if(reps[0]<e.a){S.load[e.n]=Math.max(0,w-e.p);tips.push(`${e.n} : un peu lourd, passe à ${fmt(S.load[e.n])}`)}
+  else{S.load[e.n]=w;tips.push(`${e.n} : garde ${fmt(w)}${f==='Dur'?' le temps que ça devienne plus facile':' et essaie une rep de plus'}`)}
+ });
+ if(!ex.length){msg='Valide au moins une série avant d’enregistrer.';return}
+ S.vs=(S.vs??S.hist.length)+1; // verset suivant à chaque séance enregistrée
+ S.hist.push({id:Date.now(),date,day:S.day,ex});
+ S.hist.sort((a,b)=>b.date.localeCompare(a.date));
+ S.prog[S.day].forEach(e=>delete S.draft[e.u]);
+ msg=`Bravo ! SÉANCE ${S.day+1} du ${long(date)} enregistrée.\n${tips.join('\n')}`;
+ S.day=(S.day+1)%3;date=iso();stop();
+}
+
+document.addEventListener('click',ev=>{
+ const t=ev.target.closest('[data-a]');if(!t)return;
+ const{a,v}=t.dataset,list=S.prog[S.day],e=list[v];
+ if(['del','reset','rm','restore'].includes(a)&&!t.dataset.sure){t.dataset.sure=1;t.textContent='Toucher encore pour confirmer';return}
+ if(a==='skip')return stop();
+ if(a==='backup'){$('#data').value=JSON.stringify(S);$('#data').select();return}
+ let top=a==='finish'||a==='view';
+ if(a!=='kg'&&a!=='ok')msg='';
+ ({
+  view:()=>{view=v;edit=false},
+  day:()=>S.day=+v,
+  edit:()=>{edit=!edit;if(!edit)msg=`SÉANCE ${S.day+1} enregistrée. Tu la retrouveras comme ça la prochaine fois.`},
+  kg:()=>S.load[e.n]=Math.max(0,kg(e.n)+t.dataset.d*e.p),
+  ok:()=>{const k=+t.dataset.k,d=S.draft[e.u]||={r:[],ok:[]};d.ok[k]=!d.ok[k];if(d.ok[k]){if(d.r[k]==null||d.r[k]==='')d.r[k]=last(e.n)?.reps[k]??e.a;rest(e.r)}else stop()},
+  feel:()=>{const d=S.draft[e.u]||={r:[],ok:[]};d.f=t.dataset.x},
+  up:()=>swap(+v,-1),
+  down:()=>swap(+v,1),
+  del:()=>list.splice(v,1),
+  add:()=>list.push(mk($('#custom').value.trim()||$('#pick').value)),
+  reset:()=>{S.prog=base();edit=false},
+  finish,
+  prev:()=>month.setMonth(month.getMonth()-1),
+  next:()=>month.setMonth(month.getMonth()+1),
+  rm:()=>S.hist=S.hist.filter(h=>h.id!=v),
+  restore:()=>{try{const x=JSON.parse($('#data').value);if(!Array.isArray(x.prog)||x.prog.length!==3||!Array.isArray(x.hist))throw 0;S=x;msg='Données restaurées.'}catch(err){msg='Ce texte n’est pas une sauvegarde complète. Recopie-le en entier.'}}
+ })[a]();
+ save();draw();if(top)scrollTo(0,0);
+});
+document.addEventListener('input',ev=>{
+ const t=ev.target,{u,k}=t.dataset;if(!u)return;
+ const d=S.draft[u]||={r:[],ok:[]};d.r[k]=t.value;save();
+});
+document.addEventListener('change',ev=>{
+ const t=ev.target,{f,i}=t.dataset;
+ if(t.id==='curve'){pick=t.value;draw();return}
+ if(t.id==='date'){date=t.value||iso();draw();return}
+ if(!f)return;
+ const e=S.prog[S.day][i];
+ if(f==='n'){Object.assign(e,mk(t.value),{u:e.u});delete S.draft[e.u]}
+ else{const x=parseFloat(t.value);if(x>=0){if(f==='w')S.load[e.n]=x;else if(f==='p')e.p=x;else e[f]=Math.max(1,Math.min(Math.round(x),f==='s'?8:600))}}
+ save();draw();
+});
+draw();
+try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
+</script></body></html>
